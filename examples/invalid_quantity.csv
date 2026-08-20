@@ -1,0 +1,4 @@
+warehouse_code,warehouse_name,sku,product_name,quantity
+MSK-1,Склад Москва,A-001,Клавиатура,-1
+MSK-1,Склад Москва,A-002,Мышь,1.5
+MSK-1,Склад Москва,A-003,Коврик,abc
